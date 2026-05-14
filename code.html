@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ackerman Heating &amp; Air Conditioning | Viborg's Hometown HVAC Team</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Roboto+Flex:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary-container": "#fd7a4c",
+                      "on-error": "#ffffff",
+                      "surface-tint": "#456556",
+                      "outline-variant": "#c1c8c2",
+                      "on-tertiary-container": "#a39c8e",
+                      "tertiary-fixed-dim": "#cdc6b6",
+                      "on-background": "#1b1c1c",
+                      "on-secondary": "#ffffff",
+                      "tertiary-fixed": "#eae2d2",
+                      "on-tertiary-fixed-variant": "#4b463b",
+                      "on-secondary-fixed": "#390c00",
+                      "error-container": "#ffdad6",
+                      "secondary-fixed": "#ffdbd0",
+                      "tertiary": "#221f15",
+                      "inverse-on-surface": "#f3f0f0",
+                      "secondary-fixed-dim": "#ffb59d",
+                      "tertiary-container": "#383429",
+                      "surface-variant": "#e4e2e1",
+                      "on-secondary-fixed-variant": "#832600",
+                      "on-primary-fixed-variant": "#2e4d3f",
+                      "primary-fixed-dim": "#accebc",
+                      "on-tertiary-fixed": "#1f1b12",
+                      "on-tertiary": "#ffffff",
+                      "primary-container": "#1b3a2d",
+                      "on-surface-variant": "#414844",
+                      "surface-bright": "#fcf9f8",
+                      "secondary": "#a63b10",
+                      "on-primary": "#ffffff",
+                      "primary-fixed": "#c7ebd8",
+                      "inverse-primary": "#accebc",
+                      "outline": "#727974",
+                      "surface-container-lowest": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "surface-container-highest": "#e4e2e1",
+                      "surface-container-high": "#eae7e7",
+                      "surface-container": "#f0eded",
+                      "inverse-surface": "#303030",
+                      "error": "#ba1a1a",
+                      "on-primary-fixed": "#012115",
+                      "background": "#fcf9f8",
+                      "on-secondary-container": "#681d00",
+                      "on-surface": "#1b1c1c",
+                      "surface-container-low": "#f6f3f2",
+                      "surface-dim": "#dcd9d9",
+                      "on-primary-container": "#83a493",
+                      "surface": "#fcf9f8",
+                      "primary": "#042419"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "base": "8px",
+                      "margin-mobile": "16px",
+                      "margin-desktop": "64px",
+                      "section-gap": "80px"
+              },
+              "fontFamily": {
+                      "headline-xl": ["Barlow Condensed"],
+                      "label-sm": ["Roboto Flex"],
+                      "headline-lg-mobile": ["Barlow Condensed"],
+                      "body-lg": ["Roboto Flex"],
+                      "body-md": ["Roboto Flex"],
+                      "headline-md": ["Barlow Condensed"],
+                      "headline-lg": ["Barlow Condensed"]
+              },
+              "fontSize": {
+                      "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "headline-lg": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .hard-shadow {
+            box-shadow: 4px 4px 0px 0px #1b1c1c;
+        }
+        .hard-shadow-sm {
+            box-shadow: 2px 2px 0px 0px #1b1c1c;
+        }
+        .industrial-border {
+            border: 1px solid rgba(27, 28, 28, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md">
+<!-- 1. STICKY HEADER -->
+<header class="bg-surface dark:bg-background border-b-2 border-outline-variant dark:border-outline flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 z-50 sticky top-0">
+<div class="text-headline-md font-headline-md font-extrabold text-primary dark:text-primary-fixed uppercase tracking-tight">
+            ACKERMAN HEATING &amp; AC
+        </div>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-on-surface-variant dark:text-surface-variant font-headline-md text-headline-md hover:text-secondary transition-colors" href="tel:6053265601">
+                Call Marv: (605) 326-5601
+            </a>
+<button class="bg-primary text-on-primary font-headline-md text-headline-md px-6 py-2 rounded-lg hover:bg-secondary-container transition-transform active:scale-95 duration-150 uppercase">
+                Schedule Service
+            </button>
+</div>
+<div class="md:hidden">
+<a class="bg-secondary text-on-secondary p-2 rounded flex items-center" href="tel:6053265601">
+<span class="material-symbols-outlined">call</span>
+</a>
+</div>
+</header>
+<!-- 2. HERO SECTION -->
+<section class="relative min-h-[600px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Professional installation of a Coleman HVAC unit outdoors" class="w-full h-full object-cover object-center brightness-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXjDpYmz9paxUGpyeQ9aHe2gKt97JO36HxYq76UA8QsRXOz1Jb3Izrpd4p1B4g9VHO6DVdWlH8dEOJcemZqpKw98wH80Xp2SQBHWznzWzoZm1hLSo7b9aU_bpK7-4jULiFbrvfj-GrLWYIrquHHUiJI43kHzj5dCodgKSO4lGCIvWVv1l6t9HK-95JyeGFuajGm04qm2lnFcjuIYW0WC73MtMn_KcGeilC5wt8Pih-VivmdzEt3htF9SAEwA_TJ2pUcI0tZLQ8EYVb"/>
+</div>
+<div class="container mx-auto px-margin-mobile md:px-margin-desktop relative z-10 py-16">
+<div class="grid md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-7 text-white">
+<h1 class="font-headline-xl text-headline-xl md:text-[64px] mb-6 uppercase">
+                        Viborg's Hometown HVAC Team — <span class="text-secondary-container">Fair Prices, No Runaround</span>
+</h1>
+<p class="font-body-lg text-body-lg mb-8 max-w-xl bg-primary/40 p-4 border-l-4 border-secondary-container">
+                        Family-owned since 1996. Marv shows up himself. Serving Turner County and beyond with rugged reliability.
+                    </p>
+<a class="inline-flex items-center gap-4 bg-secondary text-white font-headline-md text-headline-md px-8 py-4 rounded-lg hard-shadow transition-transform hover:-translate-y-1" href="tel:6053265601">
+<span class="material-symbols-outlined">phone_in_talk</span>
+                        CALL MARV DIRECT — (605) 326-5601
+                    </a>
+</div>
+<div class="md:col-span-5">
+<div class="bg-surface p-8 rounded-lg hard-shadow border-2 border-primary">
+<h3 class="font-headline-md text-headline-md text-primary mb-6 uppercase border-b-2 border-outline-variant pb-2">Request Fast Service</h3>
+<form class="space-y-4">
+<div>
+<label class="block font-label-sm text-label-sm uppercase mb-1">Full Name</label>
+<input class="w-full border-2 border-primary p-3 focus:ring-0 focus:border-secondary" placeholder="John Doe" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block font-label-sm text-label-sm uppercase mb-1">Phone</label>
+<input class="w-full border-2 border-primary p-3 focus:ring-0 focus:border-secondary" placeholder="(605) 000-0000" type="tel"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm uppercase mb-1">ZIP Code</label>
+<input class="w-full border-2 border-primary p-3 focus:ring-0 focus:border-secondary" placeholder="57070" type="text"/>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm uppercase mb-1">Service Needed</label>
+<select class="w-full border-2 border-primary p-3 focus:ring-0 focus:border-secondary">
+<option>Furnace Repair</option>
+<option>AC Repair</option>
+<option>New Installation</option>
+<option>Maintenance Tune-up</option>
+</select>
+</div>
+<button class="w-full bg-primary text-white font-headline-md text-headline-md py-4 rounded-lg uppercase hover:bg-primary-container transition-colors" type="submit">Submit Request</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. TRUST BAR -->
+<div class="bg-surface-container py-8 border-b border-outline-variant">
+<div class="container mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-wrap justify-around items-center gap-8 opacity-80">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">home_pin</span>
+<span class="font-headline-md text-headline-md text-primary uppercase">Locally Owned</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">verified</span>
+<span class="font-headline-md text-headline-md text-primary uppercase">30 Years Experience</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">engineering</span>
+<span class="font-headline-md text-headline-md text-primary uppercase">Licensed Techs</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">payments</span>
+<span class="font-headline-md text-headline-md text-primary uppercase">Financing Available</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-3xl" data-weight="fill">emergency</span>
+<span class="font-headline-md text-headline-md text-secondary uppercase">Emergency Service</span>
+</div>
+</div>
+</div>
+</div>
+<!-- 4. OFFER BLOCK -->
+<section class="py-section-gap">
+<div class="container mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="bg-primary-container rounded-lg p-10 flex flex-col md:flex-row items-center gap-12 hard-shadow">
+<div class="flex-1 text-on-primary-container">
+<div class="inline-block bg-secondary px-4 py-1 mb-4">
+<span class="font-headline-md text-headline-md text-white uppercase">Limited Time Special</span>
+</div>
+<h2 class="font-headline-xl text-headline-xl mb-6 uppercase text-white">Furnace Tune-Up Special — Before the SD Winter Hits</h2>
+<ul class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary-container">check_circle</span>
+<span class="font-body-lg text-body-lg">Heat Exchanger Safety Inspection</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary-container">check_circle</span>
+<span class="font-body-lg text-body-lg">Burner &amp; Ignition Calibration</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary-container">check_circle</span>
+<span class="font-body-lg text-body-lg">Filter Replacement &amp; Cleaning</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary-container">check_circle</span>
+<span class="font-body-lg text-body-lg">Carbon Monoxide Safety Check</span>
+</li>
+</ul>
+</div>
+<div class="text-center">
+<div class="bg-surface p-8 rounded-lg mb-4 border-2 border-secondary-container">
+<div class="text-on-surface font-label-sm text-label-sm uppercase">Starting At Only</div>
+<div class="text-primary font-headline-xl text-headline-xl">$89</div>
+</div>
+<button class="bg-secondary-container text-white font-headline-md text-headline-md px-10 py-4 rounded-lg hard-shadow transition-transform active:scale-95 uppercase w-full">
+                        Book My Tune-Up
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. TESTIMONIALS -->
+<section class="bg-surface-container-low py-section-gap">
+<div class="container mx-auto px-margin-mobile md:px-margin-desktop">
+<h2 class="font-headline-lg text-headline-lg text-center mb-12 uppercase text-primary">Words From Your Neighbors</h2>
+<div class="grid md:grid-cols-3 gap-gutter">
+<div class="bg-white p-8 industrial-border hard-shadow-sm flex flex-col h-full">
+<div class="flex text-secondary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md mb-6 italic flex-grow">"Marv came out on a Sunday night when our furnace quit during a blizzard. He was professional, fixed it fast, and didn't overcharge us just because it was an emergency."</p>
+<div class="border-t border-outline-variant pt-4">
+<span class="font-headline-md text-headline-md block text-primary uppercase">Robert H.</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Viborg, SD</span>
+</div>
+</div>
+<div class="bg-white p-8 industrial-border hard-shadow-sm flex flex-col h-full border-t-4 border-primary">
+<div class="flex text-secondary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md mb-6 italic flex-grow">"Swapped out our old AC for a new Coleman unit. They were in and out in one day and left the place cleaner than they found it. Best HVAC crew in the county."</p>
+<div class="border-t border-outline-variant pt-4">
+<span class="font-headline-md text-headline-md block text-primary uppercase">Sarah L.</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Centerville, SD</span>
+</div>
+</div>
+<div class="bg-white p-8 industrial-border hard-shadow-sm flex flex-col h-full">
+<div class="flex text-secondary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md mb-6 italic flex-grow">"It's hard to find honest tradespeople these days. Ackerman Heating is as honest as they come. No hidden fees, just good solid work."</p>
+<div class="border-t border-outline-variant pt-4">
+<span class="font-headline-md text-headline-md block text-primary uppercase">Dustin M.</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Irene, SD</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. SERVICES GRID -->
+<section class="py-section-gap">
+<div class="container mx-auto px-margin-mobile md:px-margin-desktop">
+<h2 class="font-headline-lg text-headline-lg text-center mb-12 uppercase text-primary">Everything For Your Comfort</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+<div class="p-6 bg-surface border-2 border-outline-variant hover:border-primary hover:bg-primary/5 transition-all text-center group cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 block">mode_fan</span>
+<h4 class="font-headline-md text-headline-md uppercase text-primary">Furnace Repair</h4>
+</div>
+<div class="p-6 bg-surface border-2 border-outline-variant hover:border-primary hover:bg-primary/5 transition-all text-center group cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 block">ac_unit</span>
+<h4 class="font-headline-md text-headline-md uppercase text-primary">AC Installation</h4>
+</div>
+<div class="p-6 bg-surface border-2 border-outline-variant hover:border-primary hover:bg-primary/5 transition-all text-center group cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 block">build</span>
+<h4 class="font-headline-md text-headline-md uppercase text-primary">AC Repair</h4>
+</div>
+<div class="p-6 bg-surface border-2 border-outline-variant hover:border-primary hover:bg-primary/5 transition-all text-center group cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 block">heat_pump</span>
+<h4 class="font-headline-md text-headline-md uppercase text-primary">Furnace Installation</h4>
+</div>
+<div class="p-6 bg-surface border-2 border-outline-variant hover:border-primary hover:bg-primary/5 transition-all text-center group cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 block">air_purifier</span>
+<h4 class="font-headline-md text-headline-md uppercase text-primary">Indoor Air Quality</h4>
+</div>
+<div class="p-6 bg-surface border-2 border-outline-variant hover:border-primary hover:bg-primary/5 transition-all text-center group cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 block">calendar_today</span>
+<h4 class="font-headline-md text-headline-md uppercase text-primary">HVAC Tune-Ups</h4>
+</div>
+<div class="p-6 bg-surface border-2 border-outline-variant hover:border-primary hover:bg-primary/5 transition-all text-center group cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 block">thermostat</span>
+<h4 class="font-headline-md text-headline-md uppercase text-primary">Smart Thermostats</h4>
+</div>
+<div class="p-6 bg-secondary border-2 border-secondary text-white transition-all text-center group cursor-pointer hard-shadow-sm">
+<span class="material-symbols-outlined text-4xl text-white mb-4 block" data-weight="fill">emergency_home</span>
+<h4 class="font-headline-md text-headline-md uppercase">Emergency HVAC</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. WHY CHOOSE ACKERMAN -->
+<section class="py-section-gap bg-primary text-white overflow-hidden">
+<div class="container mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="absolute -top-4 -left-4 w-24 h-24 border-t-8 border-l-8 border-secondary-container z-20"></div>
+<img alt="Detailed close-up of an Ackerman HVAC technician expertly inspecting an indoor furnace unit with specialized tools" class="w-full h-[500px] object-cover hard-shadow relative z-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBz8j_HivXG0Zb3oNiQTt7O_SrbnBYGohYjBc1R0UpxoMcEOl56wSKLjpw_h5NsgW4_AxrY20FZLpBrPFIXgCmeZVGrd_wX1LXFRM3fAP0ClHhc78C-RzqtSXrg3ETk7vQ-6B4GyyUnJFh7nY_L-avFHXVfgMtLmrwbzVnnY6qgVIoU1rA2etDdNICrhbZVFdJPcQrCHkYB4s-mvWJOK2ZnqjXtn3_8cjQcnGFoUAyMv1ICRM89pNK1qiwykuQFx6AsKSMCp7bKwd7l"/>
+</div>
+<div>
+<h2 class="font-headline-xl text-headline-xl mb-8 uppercase leading-tight">Reliability You Can <br/><span class="text-secondary-container">Bet The Farm On</span></h2>
+<ul class="space-y-6">
+<li class="flex gap-4">
+<span class="bg-secondary-container p-2 rounded-full h-fit">
+<span class="material-symbols-outlined text-white">person</span>
+</span>
+<div>
+<h4 class="font-headline-md text-headline-md uppercase">Marv's Handshake Guarantee</h4>
+<p class="text-on-primary-container">We're your neighbors. If we say we'll be there, we'll be there. No fine print, no corporate runaround.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<span class="bg-secondary-container p-2 rounded-full h-fit">
+<span class="material-symbols-outlined text-white">construction</span>
+</span>
+<div>
+<h4 class="font-headline-md text-headline-md uppercase">Coleman Authorized Dealer</h4>
+<p class="text-on-primary-container">We install top-tier equipment built to withstand South Dakota's toughest seasonal swings.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<span class="bg-secondary-container p-2 rounded-full h-fit">
+<span class="material-symbols-outlined text-white">savings</span>
+</span>
+<div>
+<h4 class="font-headline-md text-headline-md uppercase">Small Town Pricing</h4>
+<p class="text-on-primary-container">Our overhead is low because we're local. Those savings go directly back into your pocket.</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. SERVICE AREA MAP -->
+<section class="py-section-gap">
+<div class="container mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-4">
+<h2 class="font-headline-lg text-headline-lg text-primary uppercase mb-6">We Come to You — Across Turner County</h2>
+<div class="grid grid-cols-2 gap-4">
+<ul class="space-y-2 font-headline-md text-headline-md text-on-surface-variant">
+<li>• VIBORG</li>
+<li>• CENTERVILLE</li>
+<li>• IRENE</li>
+<li>• HURLEY</li>
+</ul>
+<ul class="space-y-2 font-headline-md text-headline-md text-on-surface-variant">
+<li>• MARION</li>
+<li>• PARKER</li>
+<li>• CHANCELLOR</li>
+<li>• DAVIS</li>
+</ul>
+</div>
+<p class="mt-8 font-body-md text-body-md border-l-2 border-primary pl-4 py-2">Serving residential and commercial clients within a 40-mile radius of Viborg.</p>
+</div>
+<div class="md:col-span-8">
+<div class="bg-surface-container h-[400px] relative rounded-lg border-2 border-primary overflow-hidden flex items-center justify-center">
+<!-- Map Visual Placeholder -->
+<div class="absolute inset-0 opacity-10">
+<svg class="w-full h-full" viewbox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+<path d="M0,200 Q200,150 400,200 T800,200" fill="none" stroke="#1b3a2d" stroke-width="2"></path>
+<path d="M200,0 Q250,200 200,400" fill="none" stroke="#1b3a2d" stroke-width="2"></path>
+</svg>
+</div>
+<div class="text-center z-10">
+<span class="material-symbols-outlined text-secondary text-6xl mb-2" data-weight="fill">location_on</span>
+<div class="font-headline-md text-headline-md text-primary uppercase">Service Area: Viborg, SD &amp; Surrounding</div>
+<img class="absolute inset-0 w-full h-full object-cover -z-10" data-location="Viborg, SD" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJZ8E3jGh2w7FjrXbRO0_lHUgNyuWbUrvnisiM0nMrexMHr1UztQ-uj9CIXen8e8Rx03NjsLTuUNXQV-DXjGfzwsPM0YTmyNaq_SGLBTuqX_uKOoX_F9uPL6ryidfD5r077xJKyXN354hQ67fZ6oiE_OpBZZhndchcIAMa_x9AC8cmzAjOnRaFGNrjoIygk8UhVKEtR5tCkAW00XM0-gNRnmXURlPb25P78YzU0ilWnnlcZFwLcDESKB7WB-p9yI4PtCh69rI_EX-Z"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 9. EMERGENCY CTA BAND -->
+<section class="bg-tertiary text-white py-12">
+<div class="container mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<h2 class="font-headline-xl text-headline-xl mb-6 uppercase">Furnace Out? AC Dead? We're Ready Today.</h2>
+<div class="flex flex-col md:flex-row justify-center items-center gap-6">
+<a class="flex items-center gap-4 bg-secondary text-white font-headline-xl text-headline-xl px-12 py-6 rounded-lg hard-shadow transition-transform hover:scale-105" href="tel:6053265601">
+<span class="material-symbols-outlined text-4xl">phone_in_talk</span>
+                    (605) 326-5601
+                </a>
+<p class="font-headline-md text-headline-md text-on-tertiary-container uppercase max-w-xs text-left">Dispatchers standing by. Rapid response for critical heating failures.</p>
+</div>
+</div>
+</section>
+<!-- 10. FAQ ACCORDION -->
+<section class="py-section-gap bg-surface-container-low">
+<div class="container mx-auto px-margin-mobile md:px-margin-desktop max-w-4xl">
+<h2 class="font-headline-lg text-headline-lg text-center mb-12 uppercase text-primary">Frequently Asked Questions</h2>
+<div class="space-y-4">
+<div class="bg-white border border-outline-variant p-6">
+<h4 class="font-headline-md text-headline-md text-primary uppercase mb-2">How fast can you get here?</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">For emergency calls, we typically arrive within 2-4 hours. Scheduled maintenance can usually be booked within 48 hours.</p>
+</div>
+<div class="bg-white border border-outline-variant p-6">
+<h4 class="font-headline-md text-headline-md text-primary uppercase mb-2">Do you service all brands?</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Yes. While we are a Coleman Authorized Dealer, we have parts and expertise to repair all major brands including Trane, Carrier, Lennox, and Goodman.</p>
+</div>
+<div class="bg-white border border-outline-variant p-6">
+<h4 class="font-headline-md text-headline-md text-primary uppercase mb-2">Is financing available?</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Absolutely. We offer flexible payment plans for new installations to ensure your home stays safe and warm without breaking the bank.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 11. FINAL CONVERSION -->
+<section class="py-section-gap bg-surface relative">
+<div class="container mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="bg-white industrial-border hard-shadow max-w-5xl mx-auto overflow-hidden flex flex-col md:flex-row">
+<div class="md:w-1/2 p-12 bg-primary-container text-white">
+<h2 class="font-headline-xl text-headline-xl mb-6 uppercase">Straight Talk, Fair Prices</h2>
+<p class="font-body-lg text-body-lg mb-8 opacity-90">Ready to experience the Ackerman difference? Fill out the form or give Marv a call directly. No sales pitches, just solutions.</p>
+<div class="space-y-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-container">call</span>
+<span class="font-headline-md text-headline-md">(605) 326-5601</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-container">location_on</span>
+<span class="font-headline-md text-headline-md uppercase">209 N Main St, Viborg, SD</span>
+</div>
+</div>
+</div>
+<div class="md:w-1/2 p-12">
+<form class="space-y-4">
+<input class="w-full border-2 border-primary p-3 focus:ring-0 focus:border-secondary" placeholder="Your Name" type="text"/>
+<input class="w-full border-2 border-primary p-3 focus:ring-0 focus:border-secondary" placeholder="Phone Number" type="tel"/>
+<textarea class="w-full border-2 border-primary p-3 focus:ring-0 focus:border-secondary" placeholder="How can we help?" rows="4"></textarea>
+<button class="w-full bg-secondary text-white font-headline-md text-headline-md py-4 rounded-lg uppercase hard-shadow transition-transform active:scale-95">Send Request</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- FOOTER -->
+<footer class="bg-primary text-on-primary border-t-4 border-secondary py-12 px-margin-mobile md:px-margin-desktop">
+<div class="container mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="text-center md:text-left">
+<div class="text-headline-sm font-headline-sm font-bold text-on-primary uppercase mb-2">ACKERMAN HEATING &amp; AC</div>
+<p class="font-body-md text-body-md opacity-80">209 N Main St, Viborg, SD 57070</p>
+<p class="font-label-sm text-label-sm mt-4">© 2024 Ackerman Heating &amp; Air Conditioning. Licensed &amp; Insured. Coleman Authorized Dealer.</p>
+</div>
+<div class="flex flex-col md:flex-row gap-8 items-center">
+<div class="flex gap-6 uppercase font-label-sm text-label-sm">
+<a class="hover:text-secondary-container transition-colors" href="#">Emergency Service</a>
+<a class="hover:text-secondary-container transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-secondary-container transition-colors" href="#">Terms of Service</a>
+</div>
+<div class="bg-white p-2 rounded">
+<!-- Coleman Logo Placeholder -->
+<div class="font-bold text-red-600 font-headline-md text-headline-md">Coleman</div>
+<div class="text-black text-[8px] text-center uppercase tracking-widest">Authorized Dealer</div>
+</div>
+</div>
+</div>
+</footer>
+<!-- MOBILE STICKY CALL BUTTON -->
+<div class="md:hidden fixed bottom-0 left-0 right-0 p-4 bg-white/95 backdrop-blur-sm border-t border-outline-variant z-[100] flex gap-4">
+<a class="flex-1 bg-secondary text-white font-headline-md text-headline-md py-4 rounded-lg text-center uppercase flex justify-center items-center gap-2" href="tel:6053265601">
+<span class="material-symbols-outlined">call</span>
+            Call Marv Now
+        </a>
+</div>
+</body></html>
